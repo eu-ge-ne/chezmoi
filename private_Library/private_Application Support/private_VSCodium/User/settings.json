@@ -13,25 +13,27 @@
   "vsicons.dontShowNewVersionMessage": true,
   "vsicons.presets.hideExplorerArrows": true,
   "workbench.startupEditor": "none",
+  "markdown.extension.toc.levels": "2..6",
 
-  // editor
+  // Editor
   "editor.fontSize": 15,
   "editor.fontFamily": "Fira Code Retina",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
   "editor.inlayHints.enabled": "offUnlessPressed",
   "editor.renderWhitespace": "trailing",
-  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.guides.bracketPairs": true,
   "editor.guides.bracketPairsHorizontal": false,
   "editor.guides.highlightActiveBracketPair": false,
   "editor.smoothScrolling": true,
 
-  // explorer
+  // Explorer
   "explorer.compactFolders": false,
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
 
-  // files
+  // Files
   "files.autoSave": "afterDelay",
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
@@ -43,20 +45,21 @@
     "**/.git/objects/**": true,
   },
 
-  // git
+  // Git
   "git.enableSmartCommit": true,
   "git.confirmSync": false,
   "git.branchRandomName.enable": true,
   "git.autofetch": true,
   "git.autofetchPeriod": 3600,
+  "git.replaceTagsWhenPull": true,
 
-  // search
+  // Search
   "search.exclude": {
     "**/node_modules": true,
     "**/dist": true,
   },
 
-  // terminal
+  // Terminal
   "terminal.integrated.fontSize": 15,
   "terminal.integrated.minimumContrastRatio": 1,
   "terminal.integrated.defaultLocation": "editor",
@@ -65,15 +68,14 @@
     "vscode.terminal-suggest": false,
   },
 
-  // workbench
-  "workbench.tree.indent": 40,
-  "workbench.iconTheme": "vscode-icons",
+  // Workbench
+  "workbench.tree.indent": 16,
   "workbench.colorTheme": "Dark+",
+  "workbench.iconTheme": "vscode-icons",
   "workbench.layoutControl.enabled": false,
   "workbench.editor.editorActionsLocation": "titleBar",
   "workbench.editor.useModal": "off",
   "workbench.cloudChanges.autoResume": "off",
   "workbench.cloudChanges.continueOn": "off",
-
   //
 }
